@@ -1,6 +1,6 @@
 using System.Threading;
 
-// Cola circular monitorizada
+// cola circular monitorizada
 class Cola
 {
     private readonly int[] datos;
@@ -21,7 +21,7 @@ class Cola
             datos[sigEnt] = x;
             sigEnt = (sigEnt + 1) % datos.Length;
             ocupados++;
-            Monitor.PulseAll(cerrojo); // (1) avisa a los consumidores de que ya hay un dato
+            Monitor.PulseAll(cerrojo); // hueco 1: avisa de que ya hay un dato
         }
     }
 
@@ -29,11 +29,11 @@ class Cola
     {
         lock (cerrojo)
         {
-            while (ocupados == 0) // (2) si la cola esta vacia el consumidor espera
+            while (ocupados == 0) // hueco 2: si esta vacia espera
                 Monitor.Wait(cerrojo);
             int x = datos[sigSal];
-            sigSal = (sigSal + 1) % datos.Length; // (3) avanza a la siguiente posicion de forma circular
-            ocupados--; // (4) hay un dato menos en la cola
+            sigSal = (sigSal + 1) % datos.Length; // hueco 3: avanza una posicion
+            ocupados--; // hueco 4: hay uno menos
             Monitor.PulseAll(cerrojo);
             return x;
         }

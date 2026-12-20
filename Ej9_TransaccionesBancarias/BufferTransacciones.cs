@@ -1,6 +1,6 @@
 using System.Threading;
 
-// Cola monitorizada del ejercicio 7 pero guardando Transaccion
+// cola monitorizada del ejercicio 7 pero guardando Transaccion
 class BufferTransacciones
 {
     private readonly Transaccion[] datos;

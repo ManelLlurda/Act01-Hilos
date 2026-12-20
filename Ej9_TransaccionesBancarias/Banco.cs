@@ -1,6 +1,6 @@
 using System;
 
-// Banco con 5 cuentas de 1000 euros
+// banco con 5 cuentas de 1000 euros
 class Banco
 {
     public const int NUM_CUENTAS = 5;
@@ -20,8 +20,8 @@ class Banco
         }
     }
 
-    // Toda la transferencia va dentro del mismo lock para que sea indivisible
-    // Al usar un solo cerrojo para todo el banco no puede haber interbloqueos
+    // toda la transferencia dentro del lock para que no se pueda partir
+    // uso un solo cerrojo para todo el banco asi no hay interbloqueos
     public void Transferir(Transaccion t)
     {
         lock (cerrojo)

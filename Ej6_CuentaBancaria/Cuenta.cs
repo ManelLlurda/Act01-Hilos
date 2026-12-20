@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Parte A - cuenta original sin proteger
+// parte A - cuenta original sin proteger
 class Cuenta
 {
     private int saldo;
@@ -24,7 +24,7 @@ class Cuenta
     }
 }
 
-// Parte A - cuenta segura con lock
+// parte A - cuenta segura con lock
 class CuentaSegura
 {
     private int saldo;
@@ -57,7 +57,7 @@ class CuentaSegura
     }
 }
 
-// Parte B - si no hay saldo el hilo que retira espera hasta que alguien ingrese
+// parte B - si no hay saldo espera
 class CuentaEspera
 {
     private int saldo;
@@ -79,7 +79,7 @@ class CuentaEspera
         {
             saldo += cantidad;
             Console.WriteLine($"[{Thread.CurrentThread.Name}] Ingresa {cantidad}. Saldo: {saldo}");
-            // avisamos a los que esperan para que vuelvan a mirar el saldo
+            // avisar a los que esperan
             Monitor.PulseAll(cerrojo);
         }
     }
@@ -88,7 +88,7 @@ class CuentaEspera
     {
         lock (cerrojo)
         {
-            // while y no if, al despertar hay que volver a comprobar el saldo
+            // while y no if para volver a mirar el saldo al despertar
             while (saldo < cantidad)
             {
                 Console.WriteLine($"[{Thread.CurrentThread.Name}] Quiere retirar {cantidad} pero hay {saldo}. Espera...");

@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Error D corregido: PulseAll solo se puede llamar teniendo el cerrojo, por eso va dentro de un lock
+// error D: el PulseAll tiene que ir dentro del lock
 class AvisoD
 {
     private readonly object cerrojo = new object();

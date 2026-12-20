@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Error A corregido: se crean hilos y se llama a Start en vez de a Run
+// error A corregido: se crean hilos y se llama a Start en vez de a Run
 class CorreccionA
 {
     public static void Ejecutar()

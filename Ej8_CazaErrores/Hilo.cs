@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Clase Hilo de los apuntes
+// clase Hilo de los apuntes
 class Hilo
 {
     private readonly string nombre;

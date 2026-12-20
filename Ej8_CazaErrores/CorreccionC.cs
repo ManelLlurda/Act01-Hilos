@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Error C corregido: la espera va dentro de un while y no de un if
+// error C corregido: la espera va dentro de un while y no de un if
 class CuentaC
 {
     private int saldo;

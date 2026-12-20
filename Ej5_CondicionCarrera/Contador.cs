@@ -1,6 +1,6 @@
 using System.Threading;
 
-// Version original, sin proteccion. Pierde incrementos
+// version original, sin proteccion. Pierde incrementos
 class Contador
 {
     public int Valor;
@@ -11,7 +11,7 @@ class Contador
     }
 }
 
-// Version corregida con lock sobre un objeto privado
+// version corregida con lock sobre un objeto privado
 class ContadorLock
 {
     private readonly object cerrojo = new object();
@@ -26,7 +26,7 @@ class ContadorLock
     }
 }
 
-// Version corregida con Interlocked. Valor es un campo para poder pasarlo con ref
+// version con Interlocked, Valor tiene que ser un campo para usar ref
 class ContadorInterlocked
 {
     public int Valor;

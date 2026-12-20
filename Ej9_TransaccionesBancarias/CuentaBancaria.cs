@@ -1,5 +1,5 @@
-// Guarda el saldo de una cuenta y cuantas operaciones ha tenido
-// No lleva lock propio porque el Banco ya bloquea la transferencia entera
+// saldo de una cuenta
+// el lock lo hace el banco
 class CuentaBancaria
 {
     public int Saldo { get; private set; }

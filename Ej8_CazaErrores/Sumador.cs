@@ -1,4 +1,4 @@
-// Sumador del ejercicio 3
+// sumador del ejercicio 3
 class Sumador
 {
     private readonly int[] datos;

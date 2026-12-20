@@ -1,6 +1,6 @@
 using System.Threading;
 
-// Hilo trabajador: saca transferencias del buffer y las pasa al banco
+// hilo trabajador: saca transferencias del buffer y las pasa al banco
 class Trabajador
 {
     private readonly BufferTransacciones buffer;

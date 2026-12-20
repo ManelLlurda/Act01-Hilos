@@ -1,7 +1,6 @@
 using System;
 
-// Ejercicio 8 - Caza de errores
-// Ejecuta las versiones corregidas de los 5 errores
+// ejercicio 8 - Caza de errores
 class Ej8
 {
     static void Main()

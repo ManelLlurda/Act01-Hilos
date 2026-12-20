@@ -1,4 +1,4 @@
-// Datos de una transferencia
+// datos de una transferencia
 class Transaccion
 {
     public int Origen { get; }
@@ -12,16 +12,11 @@ class Transaccion
         Cantidad = cantidad;
     }
 
-    // Valor especial para avisar a un trabajador de que ya no hay mas transferencias
+    // valor especial para decirle a un trabajador que ya no hay mas
     public static readonly Transaccion FIN = new Transaccion(-1, -1, 0);
 
     public bool EsFin()
     {
         return this == FIN;
-    }
-
-    public override string ToString()
-    {
-        return $"{Origen} -> {Destino}: {Cantidad} euros";
     }
 }

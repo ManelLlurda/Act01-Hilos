@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Ejercicio 6 - Cuenta bancaria
+// ejercicio 6 - Cuenta bancaria
 class Ej6
 {
     static void Main()

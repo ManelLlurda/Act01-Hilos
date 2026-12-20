@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Ejercicio 7 - Productor y consumidor
+// ejercicio 7 - Productor y consumidor
 class Ej7
 {
     static void Main()

@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Error B corregido: hay que esperar al hilo con Join antes de leer el resultado
+// error B corregido: hay que esperar al hilo con Join antes de leer el resultado
 class CorreccionB
 {
     public static void Ejecutar()

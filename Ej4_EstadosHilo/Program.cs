@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Ejercicio 4 - Estados de un hilo
+// ejercicio 4 - Estados de un hilo
 class Ej4
 {
     static void Main()

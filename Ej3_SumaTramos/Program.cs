@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Ejercicio 3 - Suma por tramos
+// ejercicio 3 - Suma por tramos
 class Sumador
 {
     private readonly int[] datos;
@@ -48,7 +48,7 @@ class Ej3
         {
             int ini = i * tam;
             int fin = ini + tam;
-            // el ultimo tramo llega hasta el final por si N no es divisible entre HILOS
+            // el ultimo llega hasta el final por si no es exacto
             if (i == HILOS - 1)
             {
                 fin = N;
@@ -62,7 +62,7 @@ class Ej3
             h.Start();
         }
 
-        // Esperamos a que todos acaben antes de sumar los parciales
+        // esperar a que acaben todos
         foreach (Thread h in hilos)
         {
             h.Join();

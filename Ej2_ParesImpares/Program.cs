@@ -1,14 +1,13 @@
 using System;
 using System.Threading;
 
-// Ejercicio 2 - Pares e impares
-// Dos hilos usan el mismo metodo, solo cambia el numero por el que empiezan
+// ejercicio 2 - Pares e impares
 class Ej2
 {
     const int LIMITE = 10;
     const bool CON_SLEEP = true;
 
-    // Metodo comun para los dos hilos, va de 2 en 2 desde el inicio
+    // metodo que usan los dos hilos, va de 2 en 2
     static void Escribir(int inicio)
     {
         for (int n = inicio; n <= LIMITE; n += 2)

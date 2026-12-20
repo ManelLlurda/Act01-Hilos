@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Error E corregido: el lock tiene que ser siempre sobre el mismo objeto
+// error E corregido: el lock tiene que ser siempre sobre el mismo objeto
 class ContadorE
 {
     private readonly object cerrojo = new object();

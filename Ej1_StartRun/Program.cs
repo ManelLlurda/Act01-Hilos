@@ -1,8 +1,7 @@
 using System;
 using System.Threading;
 
-// Ejercicio 1 - Start() y Run()
-// Ana y Beto escriben a la vez usando hilos y Main espera con Join
+// ejercicio 1 - Start y Run
 class Saludo
 {
     private readonly string nombre;
@@ -29,18 +28,18 @@ class Ej1
         Saludo a = new Saludo("Ana");
         Saludo b = new Saludo("Beto");
 
-        // Version original, se ejecuta todo en el hilo de Main uno detras de otro
+        // version original, sin hilos
         // a.Run();
         // b.Run();
 
-        // Version con hilos, cada saludo va en su propio hilo
+        // version con hilos
         Thread hiloA = new Thread(a.Run);
         Thread hiloB = new Thread(b.Run);
 
         hiloA.Start();
         hiloB.Start();
 
-        // Main espera a que acaben los dos hilos para que el mensaje salga el ultimo
+        // esperar a los dos para que Fin de Main salga el ultimo
         hiloA.Join();
         hiloB.Join();
 
